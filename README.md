@@ -21,6 +21,7 @@ Open to front-end / UI engineering roles.
 
 | Project | What it is | Why it matters |
 |---|---|---|
+| **[Arcane Forge](https://paulreitz.github.io/arcane-forge/)** ([repo](https://github.com/paulreitz/arcane-forge)) | Minecraft mod that adds an enchantment crafting system, released for two Minecraft versions with its own recipe wiki. | Taken from idea to published product with AI: I did the design, balancing and play testing, and Claude wrote most of the code. |
 | **[Nuqneh!](https://github.com/paulreitz/nuqneh)** | SolidJS command palette, built from scratch - custom DP-based fuzzy scoring and heap-based top-K ranking instead of wrapping an existing library. | Algorithmic depth (dynamic programming, priority queues) on top of real UI work, not just styling. |
 | **[Moshi](https://github.com/paulreitz/moshi)** | Desktop app for practicing Japanese via Telegram, with an AI agent giving live grammar/vocab feedback. | A real, shipped LLM-integration project — not a toy demo. |
 | **[Input Forge](https://github.com/happy-pixels/input-forge)** | Platform-agnostic keyboard/gamepad input manager for game dev, built on a command-pattern API. | Reusable systems-level game infrastructure, published to npm. |
